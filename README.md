@@ -1,0 +1,1 @@
+MediRoute, hastane doluluk ve yoğunluk verilerini şeffaf bir şekilde yöneten ve hastalar için Monad Testnet üzerinde saniyeler içinde doğrudan blokzincir tabanlı öncelikli "Fast-Track" biletleri oluşturan merkeziyetsiz bir yönlendirme protokolüdür.
